@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hawi Dandi Boru</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Hawi Dandi Boru</h1>
+  <p id="subtitle">Student Result Management System</p>
+</header>
+
+<main>
+  <section class="panel">
+    <label id="languageLabel">Choose Language</label>
+    <select id="language" onchange="changeLanguage()">
+      <option value="om">Afaan Oromoo</option>
+      <option value="en">English</option>
+    </select>
+  </section>
+
+  <section id="home" class="panel">
+    <h2 id="welcome">Baga Nagaan Dhuftan!</h2>
+    <button onclick="showPage('parent')"
+      id="parentButton">Maatii Barataa</button>
+    <button onclick="showPage('teacher')"
+      id="teacherButton">Barsiisaa</button>
+  </section>
+
+  <section id="parent" class="panel hidden">
+    <h2 id="parentTitle">Maatii Barataa</h2>
+    <input id="parentPassword" type="password"
+      placeholder="Password">
+    <input id="parentStudent" placeholder="Student ID">
+    <button onclick="parentLogin()" id="parentLoginBtn">
+      Seeni
+    </button>
+    <div id="parentMessage"></div>
+    <div id="parentResults"></div>
+    <button class="back" onclick="showPage('home')">Back</button>
+  </section>
+
+  <section id="teacher" class="panel hidden">
+    <h2 id="teacherTitle">Barsiisaa</h2>
+    <input id="teacherPassword" type="password"
+      placeholder="Password">
+    <button onclick="teacherLogin()" id="teacherLoginBtn">
+      Seeni
+    </button>
+    <div id="teacherMessage"></div>
+
+    <div id="teacherDashboard" class="hidden">
+      <hr>
+      <h3 id="registerTitle">Galmeessa Barataa</h3>
+
+      <input id="studentId" placeholder="Student ID">
+      <input id="studentName" placeholder="Maqaa Barataa">
+      <input id="studentClass" placeholder="Kutaa">
+
+      <button onclick="addStudent()" id="addStudentBtn">
+        Barataa Galmeessi
+      </button>
+
+      <hr>
+      <h3 id="gradeTitle">Qabxii Galchuu</h3>
+
+      <select id="gradeStudent"></select>
+
+      <select id="subject">
+        <option value="Og-aartii">Og-aartii</option>
+        <option value="Gadaa">Gadaa</option>
+        <option value="Afaan Oromoo">Afaan Oromoo</option>
+        <option value="English">English</option>
+        <option value="Herreega">Herreega</option>
+        <option value="F">F</option>
+        <option value="J">J</option>
+        <option value="Q">Q</option>
+      </select>
+
+      <input id="examName" placeholder="Maqaa Qormaataa">
+      <input id="score" type="number"
+        min="0" max="100" placeholder="Qabxii (0-100)">
+
+      <button onclick="saveGrade()" id="saveGradeBtn">
+        Qabxii Olkaa'i
+      </button>
+
+      <hr>
+      <h3 id="studentListTitle">Barattoota</h3>
+      <div id="studentList"></div>
+
+      <button class="back" onclick="logout()">Logout</button>
+    </div>
+
+    <button class="back" onclick="showPage('home')">Back</button>
+  </section>
+</main>
+
+<footer>
+  <p>© 2026 Hawi Dandi Boru</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

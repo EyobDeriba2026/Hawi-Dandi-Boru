@@ -1,0 +1,132 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #eef3f8;
+  color: #243247;
+  min-height: 100vh;
+}
+
+header {
+  background: #123b63;
+  color: white;
+  text-align: center;
+  padding: 30px 15px;
+}
+
+header h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+header p {
+  font-size: 15px;
+}
+
+main {
+  width: 92%;
+  max-width: 700px;
+  margin: 30px auto;
+}
+
+.panel {
+  background: white;
+  padding: 25px;
+  margin-bottom: 20px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px #00000012;
+}
+
+h2 {
+  color: #123b63;
+  margin-bottom: 20px;
+}
+
+h3 {
+  color: #176b57;
+  margin: 18px 0 12px;
+}
+
+input, select {
+  display: block;
+  width: 100%;
+  padding: 13px;
+  margin: 12px 0;
+  border: 1px solid #cbd5df;
+  border-radius: 7px;
+  font-size: 15px;
+  background: white;
+}
+
+button {
+  width: 100%;
+  padding: 13px;
+  margin: 8px 0;
+  background: #176b57;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #104b3d;
+}
+
+.back {
+  background: #65758a;
+}
+
+.hidden {
+  display: none !important;
+}
+
+#parentResults, #studentList {
+  margin-top: 20px;
+}
+
+.result-card {
+  background: #f0f6f5;
+  border-left: 4px solid #176b57;
+  padding: 14px;
+  margin: 10px 0;
+  border-radius: 6px;
+}
+
+.result-card p {
+  margin: 7px 0;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #ddd;
+  margin: 22px 0;
+}
+
+#parentMessage, #teacherMessage {
+  margin: 12px 0;
+  font-weight: bold;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #65758a;
+}
+
+@media(max-width: 500px) {
+  header h1 {
+    font-size: 25px;
+  }
+
+  .panel {
+    padding: 18px;
+  }
+}
